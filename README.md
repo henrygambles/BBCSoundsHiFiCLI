@@ -33,3 +33,7 @@ options:
 ```
 
 ![radio-demo](https://user-images.githubusercontent.com/47319147/202790338-847c1321-4898-4a62-bca6-77317bedca92.gif)
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=henrygambles/BBCSoundsHiFiCLI&type=Date)](https://star-history.com/#henrygambles/BBCSoundsHiFiCLI&Date)
