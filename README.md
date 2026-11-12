@@ -36,4 +36,4 @@ options:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=henrygambles/BBCSoundsHiFiCLI&type=Date)](https://star-history.com/#henrygambles/BBCSoundsHiFiCLI&Date)
+![Star history](.github/star-history.svg)
